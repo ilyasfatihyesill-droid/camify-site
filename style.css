@@ -176,6 +176,26 @@ footer a { color: var(--muted); }
 .look-dream91 > svg { filter: blur(1.2px) saturate(0.75) brightness(1.12) contrast(0.85); }
 .look-dream91 .tint { opacity: 0.35; background: #e6c6f0; mix-blend-mode: screen; }
 .look-dream91 .flash { opacity: 0.6; }
+.look-snap50 > svg { filter: saturate(1.05) brightness(1.1) contrast(0.9); }
+.look-snap50 .border-black { opacity: 1; box-shadow: inset 0 0 0 14px #f4f1ea, inset 0 -64px 0 0 #f4f1ea; }
+.look-snap50 .flash { opacity: 0.7; }
+.look-glow07 > svg { filter: saturate(1.05) brightness(1.1) contrast(0.95) sepia(0.08); }
+.look-glow07 .flash { opacity: 1; }
+.look-dijicam > svg { filter: saturate(1.1) contrast(1.15) hue-rotate(-6deg); }
+.look-dijicam .grain { opacity: 0.4; }
+.look-home95 > svg { filter: blur(0.7px) saturate(1.3) sepia(0.15) contrast(0.92); }
+.look-home95 .scan { opacity: 0.35; }
+.look-palm04 > svg { filter: saturate(1.15) contrast(1.05) hue-rotate(10deg) brightness(1.05); }
+.look-palm04 .scan { opacity: 0.25; }
+.look-night98 > svg { filter: grayscale(1) brightness(1.15) contrast(1.1); }
+.look-night98 .tint { opacity: 0.85; background: #4fdc5a; mix-blend-mode: multiply; }
+.look-night98 .grain { opacity: 1; }
+.look-night98 .vignette { opacity: 0.8; }
+.look-sunny97 > svg { filter: brightness(1.18) saturate(1.25) contrast(0.88); }
+.look-sunny97 .leak { opacity: 0.6; }
+.look-home95 .stamp, .look-palm04 .stamp, .look-night98 .stamp, .look-sunny97 .stamp { opacity: 1; writing-mode: horizontal-tb; }
+.look-home95 .rec, .look-palm04 .rec, .look-night98 .rec, .look-sunny97 .rec { opacity: 1; }
+
 
 @media (prefers-reduced-motion: reduce) {
   .vf *, .vf > svg { animation: none !important; transition: none !important; }
