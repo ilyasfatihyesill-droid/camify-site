@@ -33,6 +33,26 @@ a:hover { color: var(--ink); }
 .top nav { display: flex; gap: 1.4rem; font-size: 0.95rem; }
 .top nav a { color: var(--muted); text-decoration: none; }
 .top nav a:hover, .top nav a[aria-current] { color: var(--ink); }
+.top nav { align-items: center; }
+
+/* Dil menüsü: betiksiz açılır liste */
+.langs { position: relative; }
+.langs summary { display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer; list-style: none;
+  color: var(--muted); padding: 0.3rem 0.65rem; border: 1px solid var(--line); border-radius: 999px; }
+.langs summary::-webkit-details-marker { display: none; }
+.langs summary:hover, .langs[open] summary { color: var(--ink); }
+.langs summary svg { width: 1rem; height: 1rem; flex: none; }
+.langs ul { position: absolute; right: 0; top: calc(100% + 0.5rem); z-index: 20; margin: 0; padding: 0.4rem;
+  list-style: none; min-width: 12rem; background: var(--surface); border: 1px solid var(--line); border-radius: 1rem;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45); }
+.top nav .langs a { display: block; padding: 0.45rem 0.8rem; border-radius: 0.6rem; color: var(--muted); }
+.top nav .langs a:hover { color: var(--ink); background: var(--line); }
+.top nav .langs a[aria-current] { color: var(--ink); box-shadow: inset 2px 0 0 var(--leak); }
+
+/* Doğu Asya dilleri: satır kırma ve sıkı başlık aralığı yerine biraz daha açık satır */
+:lang(ko) { word-break: keep-all; }
+:lang(ja), :lang(zh-Hans) { line-break: strict; }
+:lang(ja) h1, :lang(ko) h1, :lang(zh-Hans) h1 { letter-spacing: 0; line-height: 1.15; }
 
 /* Giriş */
 .hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 4rem; align-items: start;
@@ -107,6 +127,8 @@ footer a { color: var(--muted); }
   .wrap { padding: 0 1.1rem; }
   .camera { padding: 0.7rem; border-radius: 1.5rem; }
   .top nav a.hide-sm { display: none; }
+  .langs summary span { display: none; }
+  .langs summary { padding: 0.45rem; }
 }
 
 /* ---- Kamera görünümleri (yaklaşık; asıl efekt uygulamada) ---- */
@@ -169,10 +191,9 @@ footer a { color: var(--muted); }
 .look-cine8 > svg { filter: sepia(0.45) saturate(1.5) contrast(1.1); animation: flicker 0.18s steps(2) infinite; }
 .look-cine8 .grain, .look-cine8 .vignette { opacity: 1; }
 @keyframes flicker { 50% { filter: sepia(0.45) saturate(1.5) contrast(1.1) brightness(1.1); transform: translateY(1px); } }
-.look-phone06 > svg { filter: blur(1.4px) saturate(0.7) contrast(1.15); }
-.look-phone06 .tint { opacity: 0.5; background: #a8c890; mix-blend-mode: multiply; }
-.look-phone06 .blocks { opacity: 0.5; }
-.look-phone06 .grain { opacity: 0.8; }
+.look-vlog13 > svg { filter: contrast(1.18) saturate(1.05) brightness(0.98); }
+.look-vlog13 .tint { opacity: 0.25; background: #7fc4c8; mix-blend-mode: soft-light; }
+.look-vlog13 .grain { opacity: 0.5; }
 .look-dream91 > svg { filter: blur(1.2px) saturate(0.75) brightness(1.12) contrast(0.85); }
 .look-dream91 .tint { opacity: 0.35; background: #e6c6f0; mix-blend-mode: screen; }
 .look-dream91 .flash { opacity: 0.6; }
